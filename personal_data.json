@@ -1,0 +1,48 @@
+{
+  "creator": {
+    "name": "Namit Srivastava",
+    "role": "Full Stack Web Developer (MERN) & AI Engineer",
+    "note": "This AI portfolio assistant was built and trained by Namit Srivastava himself using FastAPI, Groq, and Python.",
+    "address": "Azimullah Chauraha Main road Bhadohi , UP 221401." ,
+    "Phone number": "7905879684"
+  },
+
+  "education_extra": {
+    "class_10": {
+      "school": "Y.M Convent School Gyanpur,UP",
+      "board": "Central Board of Secondary Education(CBSE)",
+      "year": "2020",
+      "percentage": "77.4%"
+    },
+    "class_12": {
+      "school": "Bhartiya Shiksha Mandir Varanasi,UP",
+      "board": "Uttar Pradesh Madhyamik Shiksha Parishad Intermedaite Board",
+      "year": "2022",
+      "stream": "Physics Chemistry Mathematics (PCM)",
+      "percentage": "83%"
+    },
+    "bca": {
+      "college": "Mahatma Gandhi Kashi Vidyapeeth (MGKVP), Varanasi",
+      "duration": "2024 - 2027 (Final Year)",
+      "cgpa": "7.9"
+    }
+  },
+
+  "links": {
+    "github": "https://github.com/namit-srivastava107",
+    "leetcode": "https://leetcode.com/u/namit-srivastava/",
+    "portfolio": "https://portfolio-website-nmy6.onrender.com/",
+    "email": "namitsrivastava814@gmail.com",
+    "resume-link":"file:///C:/Users/NAMIT/Downloads/Namit_Srivastava_Resume.pdf"
+  },
+
+  "projects-links": {
+    "AI-Resume-Screener": "https://incomparable-buttercream-7b1173.netlify.app/",
+    "Singh-Bus service": "https://singhbus-service.onrender.com/",
+    "Wanderlust Site": "https://wanderlust-project-y7sd.onrender.com/listings"
+  },
+
+  "about_me": "I am Passionate Tech enthusiast who always loves to learn ai and technology.",
+
+  "extra_notes": "Yaha koi bhi aur cheez daal sakte ho jo AI ko pata honi chahiye — playing badminton, my goal is to become a AI ML engineer, Distinction in class 12th exam and Topper in District and Publish Photo in Newspaper, etc."
+}
