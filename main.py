@@ -25,7 +25,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",       # local Vite dev server
         "http://127.0.0.1:5173",
-        "https://your-frontend-domain.com",  # replace with deployed frontend URL
+        "https://whimsical-donut-cbfd4a.netlify.app",  # replace with deployed frontend URL
     ],
     allow_credentials=True,
     allow_methods=["*"],
